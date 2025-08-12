@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Image Gallery</h1>
+
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+  </div>
+
+  <div class="gallery">
+    <div class="image nature"><img src="Nature.jpg.jpg" onclick="openLightbox(this)" /></div>
+    <div class="image city"><img src="city.jpg" onclick="openLightbox(this)" /></div>
+    <div class="image animals"><img src="Animal.jpg.jpg" onclick="openLightbox(this)" /></div>
+    <div class="image nature"><img src="Nature 2.jpg" onclick="openLightbox(this)" /></div>
+    <div class="image city"><img src="HUB.JPG" onclick="openLightbox(this)" /></div>
+    <div class="image animals"><img src="Animal.jpg" onclick="openLightbox(this)" /></div>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="">
+    <span class="prev" onclick="changeImage(-1)">❮</span>
+    <span class="next" onclick="changeImage(1)">❯</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
